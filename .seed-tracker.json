@@ -13,8 +13,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.1-print-formatted-welcome-message",
       "lastSolvedAt": "2026-12-16T10:42:18.061Z"
+    },
+    "Q0.10": {
+      "questionId": "Q0.10",
+      "title": "Check Odd or Even Number",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.10-check-odd-or-even-number",
+      "lastSolvedAt": "2026-12-16T16:28:31.032Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-16T10:42:18.061Z"
+  "lastSynced": "2026-12-16T16:28:31.032Z"
 }
