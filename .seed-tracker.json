@@ -78,8 +78,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.2-print-newline-escape-sequence",
       "lastSolvedAt": "2026-12-17T16:05:30.478Z"
+    },
+    "Q0.11": {
+      "questionId": "Q0.11",
+      "title": "Sum of Two Integers",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.11-sum-of-two-integers",
+      "lastSolvedAt": "2026-12-17T16:05:41.475Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-17T16:05:30.478Z"
+  "lastSynced": "2026-12-17T16:05:41.475Z"
 }
