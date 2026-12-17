@@ -169,8 +169,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.16-zero-padded-integer-formatting",
       "lastSolvedAt": "2026-12-17T16:58:59.861Z"
+    },
+    "Q0.17": {
+      "questionId": "Q0.17",
+      "title": "Octal or Hexadecimal to Decimal",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.17-octal-or-hexadecimal-to-decimal",
+      "lastSolvedAt": "2026-12-17T16:59:08.548Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-17T16:58:59.861Z"
+  "lastSynced": "2026-12-17T16:59:08.548Z"
 }
