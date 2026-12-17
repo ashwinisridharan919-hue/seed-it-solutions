@@ -117,8 +117,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.12-product-of-two-integers",
       "lastSolvedAt": "2026-12-17T16:06:03.188Z"
+    },
+    "Q0.15": {
+      "questionId": "Q0.15",
+      "title": "Float to Integer Truncation",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.15-float-to-integer-truncation",
+      "lastSolvedAt": "2026-12-17T16:58:21.765Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-17T16:58:16.851Z"
+  "lastSynced": "2026-12-17T16:58:21.765Z"
 }
