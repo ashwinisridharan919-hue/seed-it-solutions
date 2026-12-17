@@ -4,7 +4,7 @@
  * Difficulty: Easy
  * Level: Level 1
  * Platform: SEED-IT Platform (https://seedit.site)
- * Date Solved: 2026-12-16
+ * Date Solved: 2026-12-17
  * Language: java
  */
 
@@ -15,7 +15,7 @@ public class Main {
         Scanner sc = new Scanner(System.in);
         // Write your solution here
       int n=sc.nextInt();
-      char ch=(char) n;
-      System.out.print(ch);
+      char ch=(char)n;
+      System.out.println(ch);
     }
 }
