@@ -39,8 +39,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.14-ascii-code-to-character",
       "lastSolvedAt": "2026-12-16T16:28:37.490Z"
+    },
+    "Q0.3": {
+      "questionId": "Q0.3",
+      "title": "Print Percent Symbols",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.3-print-percent-symbols",
+      "lastSolvedAt": "2026-12-17T16:05:08.064Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-16T16:28:37.490Z"
+  "lastSynced": "2026-12-17T16:05:08.064Z"
 }
