@@ -194,7 +194,7 @@
         "java"
       ],
       "folderPath": "Problems/Level-1/General/Q0.20-print-newline-escape-literal",
-      "lastSolvedAt": "2026-12-17T16:59:15.559Z"
+      "lastSolvedAt": "2026-12-18T13:31:56.176Z"
     },
     "Q0.22": {
       "questionId": "Q0.22",
@@ -211,5 +211,5 @@
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-18T13:31:48.819Z"
+  "lastSynced": "2026-12-18T13:31:56.176Z"
 }
