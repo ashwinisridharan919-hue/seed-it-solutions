@@ -273,8 +273,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.59-check-power-of-two",
       "lastSolvedAt": "2026-12-19T15:12:33.343Z"
+    },
+    "Q0.56": {
+      "questionId": "Q0.56",
+      "title": "Sum of Factorials from 1 to N",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.56-sum-of-factorials-from-1-to-n",
+      "lastSolvedAt": "2026-12-20T06:58:25.466Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-19T15:12:33.343Z"
+  "lastSynced": "2026-12-20T06:58:25.466Z"
 }
