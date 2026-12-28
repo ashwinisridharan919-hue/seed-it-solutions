@@ -365,9 +365,9 @@
       "folderPath": "Problems/Level-1/General/Q0.181-check-palindrome-number",
       "lastSolvedAt": "2026-12-25T17:19:36.485Z"
     },
-    "Q0.271": {
-      "questionId": "Q0.271",
-      "title": "Print Duplicate Characters in String",
+    "Q0.278": {
+      "questionId": "Q0.278",
+      "title": "Reverse Odd Length Words in Sentence",
       "level": 1,
       "category": "General",
       "difficulty": "Easy",
@@ -375,10 +375,10 @@
       "languages": [
         "java"
       ],
-      "folderPath": "Problems/Level-1/General/Q0.271-print-duplicate-characters-in-string",
-      "lastSolvedAt": "2026-12-28T16:05:57.127Z"
+      "folderPath": "Problems/Level-1/General/Q0.278-reverse-odd-length-words-in-sentence",
+      "lastSolvedAt": "2026-12-28T16:05:58.660Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-28T16:05:57.127Z"
+  "lastSynced": "2026-12-28T16:05:58.660Z"
 }
